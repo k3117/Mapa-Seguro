@@ -1,6 +1,6 @@
 {
  "_comentario": "Gerado por scripts/coletar_ocorrencias.py a partir de notas oficiais. Nenhum texto, nome ou endereço é armazenado.",
- "gerado_em": "2026-11-29T18:00:08+00:00",
+ "gerado_em": "2026-11-30T22:35:42+00:00",
  "desde": "2015-01-01",
  "fontes_consultadas": [
   {
@@ -19,8 +19,43 @@
    "api": "https://goias.gov.br/policiamilitar/wp-json/wp/v2/posts"
   }
  ],
- "total": 2679,
+ "total": 2680,
  "ocorrencias": [
+  {
+   "id": "pcgo-264339",
+   "categoria": "violencia_sexual",
+   "categorias_secundarias": [],
+   "publico": "mulheres",
+   "municipio": "Anápolis",
+   "codigo_ibge": "5201108",
+   "bairro": "Setor Central",
+   "precisao_local": "bairro",
+   "lat": -16.3253,
+   "lon": -48.9561,
+   "data_publicacao": "2026-11-30",
+   "data_fato": "2026-11-12",
+   "status_juridico": "investigacao",
+   "medidas": [
+    "prisão"
+   ],
+   "fonte_status": "oficial_confirmada",
+   "fontes": [
+    {
+     "orgao": "Polícia Civil do Estado de Goiás",
+     "sigla": "PCGO",
+     "url": "https://goias.gov.br/policiacivil/pcgo-prende-investigado-por-praticar-estupros-e-roubos-contra-mulheres-em-anapolis/",
+     "data_publicacao": "2026-11-30",
+     "tipo": "nota_oficial"
+    }
+   ],
+   "classificador": 6,
+   "extracao": "conteudo",
+   "coletado_em": "2026-11-30",
+   "modificado_fonte": "2026-11-30T16:21:25",
+   "possivel_duplicidade": [],
+   "reportagens": [],
+   "destaque": false
+  },
   {
    "id": "pcgo-264328",
    "categoria": "violencia_sexual_crianca",

@@ -280,5 +280,10 @@
   "lon": -48.9557,
   "tipo": "suburb"
  },
- "Jardim das Paineiras|5217609": null
+ "Jardim das Paineiras|5217609": null,
+ "Setor Central|5201108": {
+  "lat": -16.3253,
+  "lon": -48.9561,
+  "tipo": "suburb"
+ }
 }
