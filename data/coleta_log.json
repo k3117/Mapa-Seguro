@@ -1,12 +1,18 @@
 {
- "executado_em": "2026-12-03T11:31:39+00:00",
- "posts_analisados": 2794,
+ "executado_em": "2026-12-04T18:00:35+00:00",
+ "posts_analisados": 2868,
  "registros": 2680,
  "eventos": [
   {
    "nivel": "erro",
    "site": "PCGO",
    "termo": "feminicídio",
+   "msg": "HTTP 503"
+  },
+  {
+   "nivel": "erro",
+   "site": "PCGO",
+   "termo": "matou a ex",
    "msg": "HTTP 503"
   },
   {
@@ -30,7 +36,13 @@
   {
    "nivel": "erro",
    "site": "PCGO",
-   "termo": "pornografia infantil",
+   "termo": "exploração sexual",
+   "msg": "HTTP 503"
+  },
+  {
+   "nivel": "erro",
+   "site": "PCGO",
+   "termo": "importunação sexual",
    "msg": "HTTP 503"
   },
   {
@@ -60,18 +72,6 @@
   {
    "nivel": "erro",
    "site": "PCGO",
-   "termo": "tortura criança",
-   "msg": "HTTP 503"
-  },
-  {
-   "nivel": "erro",
-   "site": "PCGO",
-   "termo": "homicídio criança",
-   "msg": "HTTP 503"
-  },
-  {
-   "nivel": "erro",
-   "site": "PCGO",
    "termo": "Deam",
    "msg": "HTTP 503"
   },
@@ -83,7 +83,19 @@
   },
   {
    "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-em-flagrante-autor-de-feminicidio-qualificado-praticado-na-presenca-da-filha-da-vitima/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-em-acao-conjunta-com-a-pcpe-cumpre-mandado-e-prende-investigado-por-feminicidio/"
+  },
+  {
+   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-homem-suspeito-de-tentativa-de-feminicidio-perseguicao-e-ameaca-cometidos-contra-sua-ex-companheira/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-homem-que-tentou-matar-ex-companheira-a-facadas-por-nao-aceitar-fim-do-relacionamento/"
   },
   {
    "nivel": "info",
@@ -92,6 +104,18 @@
   {
    "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-desmantela-esquema-de-fraude-e-extorsao-em-redes-sociais/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/operacao-arcanjo-gabriel-pcgo-prende-padrasto-investigado-por-estuprar-criancas-e-matar-companheira-ateando-fogo-nela/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/policia-civil-participa-de-balanco-das-forcas-de-seguranca-sobre-os-indices-criminais/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/policia-civil-delimita-autoria-e-conduta-de-fisiculturista-por-feminicidio-contra-sua-companheira/"
   },
   {
    "nivel": "info",
@@ -179,39 +203,19 @@
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/dih-apreende-adolescente-que-matou-homem-apos-caca/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/gih-prende-filho-que-matou-o-proprio-pai/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/homem-que-matou-idosa-para-roubar-bolsa-e-preso-pela-policia-civil/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/dih-apresenta-dupla-que-matou-adolescente-rival-no-trafico/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/caso-oscar-policia-civil-apresenta-resultado-de-investigacao-sobre-morte-de-policial/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/preso-homem-que-matou-mae-e-filho-por-divida-de-drogas/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/serial-killer-tiago-henrique-gomes-e-indiciado-pela-policia-civil-por-morte-de-prostituta-em-frente-a-motel/"
-  },
-  {
-   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/operacao-marias-pcgo-prende-homem-investigado-por-estupro-de-vulneravel-apos-encontro-marcado-pela-internet/"
   },
   {
    "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/policia-civil-cumpre-mandado-de-busca-contra-investigado-por-estupro-de-vulneravel-e-apreende-armas/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-em-flagrante-homem-que-estuprou-mulher-apos-confraternizacao-em-sua-residencia/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-homem-em-flagrante-por-trafico-de-drogas-e-por-manter-vitima-em-carcere-privado-ha-aproximadamente-um-ano/"
   },
   {
    "nivel": "info",
@@ -235,6 +239,14 @@
   },
   {
    "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-foragido-no-mt-condenado-a-mais-de-18-anos-por-diversos-crimes/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-investigado-por-crimes-virtuais-envolvendo-abuso-sexual-infantil-em-operacao-da-pcrj/"
+  },
+  {
+   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-foragido-em-alagoas-por-estupro-de-vulneravel-importunacao-sexual-e-divulgacao-de-pornografia-infantil/"
   },
   {
@@ -255,6 +267,10 @@
   },
   {
    "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/operacao-mulher-segura-prisao-em-minas-gerais/"
+  },
+  {
+   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/operacao-mulher-segura-prisao-por-estupro-de-vulneravel/"
   },
   {
@@ -263,11 +279,23 @@
   },
   {
    "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/policia-civil-prende-em-flagrante-homem-que-tentou-estuprar-mulher-em-seu-local-de-trabalho/"
+  },
+  {
+   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-no-df-pai-investigado-por-drogas-e-estuprar-a-filha-de-11-anos/"
   },
   {
    "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/policia-civil-prende-mulher-em-flagrante-por-omissao-em-caso-de-estupro-de-vulneravel-e-abandono-de-incapaz/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-investigado-por-estuprar-vitima-menor-de-14-anos/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-homem-que-abordou-mulher-no-meio-da-rua-e-a-estuprou-dentro-de-carro/"
   },
   {
    "nivel": "info",
@@ -280,6 +308,10 @@
   {
    "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-e-pmgo-prendem-condenado-a-20-anos-por-estupro-de-vulneravel-que-estava-escondido-no-topo-de-uma-arvore/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-homem-que-estuprou-obrigou-mulher-a-cozinhar-para-ele-e-roubou-sua-moto/"
   },
   {
    "nivel": "info",
@@ -315,11 +347,19 @@
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/operacao-arcanjo-gabriel-pcgo-prende-padrasto-investigado-por-estuprar-criancas-e-matar-companheira-ateando-fogo-nela/"
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-cumpre-mandado-de-prisao-do-rj-contra-cirurgiao-plastico-por-crimes-contra-ex-companheira/"
   },
   {
    "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/operacao-protecao-integral-pcgo-prende-no-rj-padrasto-e-mae-de-vitima-que-foi-estuprada-por-mais-de-10-anos/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-homem-que-estuprou-crianca-de-8-anos/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/dono-de-barraca-de-festa-junina-e-preso-por-estupro/"
   },
   {
    "nivel": "info",
@@ -339,7 +379,15 @@
   },
   {
    "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/homem-e-preso-por-trafico-de-drogas-e-estupro-no-nordeste-goiano/"
+  },
+  {
+   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-cumpre-mandado-de-prisao-do-to-por-estupro-de-vulneravel/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/lider-religioso-e-preso-por-estupro-de-fiel/"
   },
   {
    "nivel": "info",
@@ -355,6 +403,10 @@
   },
   {
    "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/policia-civil-prende-motorista-de-transporte-clandestino-suspeito-de-estuprar-passageira/"
+  },
+  {
+   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-em-menos-de-72-horas-ex-padrasto-por-estupro/"
   },
   {
@@ -363,7 +415,19 @@
   },
   {
    "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/policia-civil-prende-homem-por-roubar-residencia-e-estuprar-moradora/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/xadrez-121-dupla-e-presa-em-flagrante-por-subtrair-semijoias-de-comercio/"
+  },
+  {
+   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-padrasto-por-estupro-contra-enteada-de-10-anos/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/xadrez-121-pcgo-deflagra-operacao-para-cumprimento-de-mandados-de-prisoes-e-flagrantes/"
   },
   {
    "nivel": "info",
@@ -379,54 +443,6 @@
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-homem-por-estupro-de-vulneravel-contra-duas-criancas/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/homem-e-preso-no-distrito-de-bezerra-por-abusar-de-enteada-de-11-anos/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-em-flagrante-homem-por-importunacao-sexual-e-estupro-de-vulneravel/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-homem-por-estupro-de-vulneravel-contra-crianca-de-11-anos/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/padrasto-e-preso-suspeito-de-abusar-sexualmente-de-enteada-de-10-anos/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/shamar-pcgo-prende-idoso-por-estupro-praticado-contra-a-propria-afilhada/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-e-pcmg-prendem-casal-por-estupro-de-vulneravel/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/shamar-pcgo-prende-homem-por-estupro-de-vulneravel-contra-criancas-de-7-e-10-anos/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-investigado-por-estuprar-e-fotografar-partes-intimas-de-criancas/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-homem-pelo-crime-de-estupro-de-vulneravel/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/padrasto-e-preso-apos-adolescente-contar-a-mae-que-era-vitima-de-estupro/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/dono-de-oficina-e-preso-por-violentar-adolescente-que-prestava-servico-no-local/"
-  },
-  {
-   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/operacao-marias-pcgo-realiza-acao-educativa-em-escola-e-prende-suspeito-de-abuso-sexual-de-adolescente/"
   },
   {
@@ -439,23 +455,11 @@
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-investigado-por-crimes-virtuais-envolvendo-abuso-sexual-infantil-em-operacao-da-pcrj/"
-  },
-  {
-   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/policia-civil-prende-investigado-por-crimes-sexuais-contra-adolescente-que-treinava-para-ser-jogador-de-futebol/"
   },
   {
    "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-homem-em-flagrante-por-armazenar-material-de-exploracao-sexual-envolvendo-criancas-e-adolescentes/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-homem-que-estuprou-obrigou-mulher-a-cozinhar-para-ele-e-roubou-sua-moto/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-homem-que-estuprou-crianca-de-8-anos/"
   },
   {
    "nivel": "info",
@@ -467,11 +471,55 @@
   },
   {
    "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/homem-e-preso-no-distrito-de-bezerra-por-abusar-de-enteada-de-11-anos/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/padrasto-e-preso-suspeito-de-abusar-sexualmente-de-enteada-de-10-anos/"
+  },
+  {
+   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-homem-por-abuso-sexual-infantil-e-armazenamento-de-conteudo-envolvendo-criancas-e-animais/"
   },
   {
    "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-investigado-por-estuprar-e-fotografar-partes-intimas-de-criancas/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/dono-de-oficina-e-preso-por-violentar-adolescente-que-prestava-servico-no-local/"
+  },
+  {
+   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/menina-de-5-anos-fala-sobre-abusos-sexuais-sofridos-a-mae-de-amiga-e-autor-e-preso/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/homem-estupra-crianca-na-frente-de-sua-avo-vitima-de-carcere-privado-e-e-preso-em-flagrante/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/suspeito-de-estuprar-enteada-de-7-anos-e-preso-apos-crianca-revelar-abuso-a-professora/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pc-prende-mae-que-instruiu-sua-filha-a-confessar-que-sofreu-abuso-sexual-pelo-padrastro/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pc-investiga-baba-por-denunciar-falso-crime-de-estupro-a-crianca-de-7/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/policia-civil-prende-suspeito-de-estuprar-crianca-dos-3-aos-9-anos/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/mulher-e-presa-suspeita-de-abusar-sexualmente-da-propria-sobrinha-menor-de-idade/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/autor-de-estupro-a-menor-de-16-anos-e-preso-pela-dpca-de-aparecida/"
   },
   {
    "nivel": "info",
@@ -487,7 +535,55 @@
   },
   {
    "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/idoso-e-preso-por-abusar-sexualmente-de-neta-de-9-anos/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/policia-civil-indicia-homem-por-estupro-de-duas-criancas-suspeito-esta-foragido/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-e-pmmg-investigam-e-prendem-pai-suspeito-de-abuso-sexual-contra-a-filha-crime-foi-transmitido-pela-web/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/dpca-prende-preventivamente-homem-investigado-suspeito-de-estupro-a-filha-adolescente-menina-ficou-gravida/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/operacao-anjo-mau-prende-pastor-investigado-por-estupro-a-crianca-de-10-anos/"
+  },
+  {
+   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/operacao-luz-da-infancia-4-cumpre-mais-de-30-mandados-judiciais/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/dpca-prende-suspeito-de-abuso-sexual-a-menor/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/dpca-prende-suspeito-de-abuso-sexual-contra-crianca-em-2014/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/padrasto-e-preso-suspeito-de-abusar-sexualmente-de-enteadas-com-conivencia-da-mulher/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/policia-civil-prende-homem-que-estuprou-e-engravidou-menor-deficiente/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/deic-apresenta-caso-do-menino-antonyo-a-imprensa/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/agenda-do-delegado-geral-e-do-delegado-geral-adjunto-313/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/cultura-do-estupro/"
   },
   {
    "nivel": "info",
@@ -527,47 +623,11 @@
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-investigado-por-armazenar-pornografia-infantil-e-filmar-crianca-enquanto-a-estuprava/"
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-e-pcsp-identificam-e-prendem-suspeito-que-usava-perfil-falso-para-coagir-adolescentes-2/"
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/suspeito-de-estuprar-enteada-de-7-anos-e-preso-apos-crianca-revelar-abuso-a-professora/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/operacao-visibilis-dpca-prende-investigado-por-tentativa-de-homicidio/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/policiais-de-aparecida-realizam-operacao-contra-exploracao-sexual/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/agenda-do-delegado-geral-e-do-delegado-geral-adjunto-313/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/resultados-da-espc-do-ano-de-2016/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/preso-grupo-de-travestis-suspeito-de-homicidios-e-exploracao-sexual/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/policiais-civis-se-capacitam-no-combate-a-exploracao-sexual-infantil/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-cumpre-buscas-e-investiga-importunacao-sexual-por-parte-de-homem-que-se-despia-durante-prestacao-de-servicos/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-cumpre-mandado-de-busca-contra-padrasto-por-importunacao-sexual-e-por-armazenar-imagens-intimas-de-enteada/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-homem-em-flagrante-por-importunar-sexualmente-enteada-adolescente/"
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-cumpre-mandado-de-busca-contra-motorista-de-aplicativo-investigado-por-possuir-material-de-pornografia-infantil/"
   },
   {
    "nivel": "info",
@@ -575,27 +635,63 @@
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/policia-civil-prende-homem-que-perseguia-mulheres-para-praticar-importunacao-sexual/"
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/homem-e-preso-em-flagrante-por-extorquir-adolescente-para-nao-divulgar-fotos-intimas/"
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/operacao-pecattor-pcgo-prende-pastor-investigado-por-crimes-sexuais/"
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-conclui-que-mortes-de-ex-sogro-e-a-mae-dele-foi-motivada-por-envenenamento/"
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/motociclista-que-importunava-mulheres-em-via-publica-e-preso-em-flagrante/"
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-mulher-por-vender-pornografia-infantil-da-filha-de-8-anos/"
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/diretor-de-escola-e-investigado-por-crimes-de-importunacao-e-assedio-sexual-contra-estudante/"
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-investigado-por-armazenar-pornografia-infantil-e-filmar-crianca-enquanto-a-estuprava/"
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/operacao-mundare-pcgo-prende-servidor-publico-por-assedio-e-importunacao-sexual/"
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/operacao-crianca-segura-pcgo-combate-crimes-de-pornografia-infantil-na-internet/"
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/homem-e-preso-em-flagrante-por-importunacao-sexual/"
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/ciberneticos-deflagra-operacao-meu-zeloso-guardador-ii-contra-pornografia-infantil-pela-internet/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/alego-realiza-mocao-de-aplauso-a-dercc-em-reconhecimento-a-participacao-da-especializada-na-operacao-luz-na-infancia-2/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/dpca-apreende-material-de-pornografia-infantil/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/policiais-civis-se-capacitam-no-combate-a-exploracao-sexual-infantil/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-montador-de-moveis-suspeito-de-estuprar-crianca-autista-durante-o-trabalho/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/policia-civil-prende-dois-homens-em-flagrante-por-violencia-sexual-contra-cadela/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/operacao-agata/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/operacao-protetor-pcgo-realiza-buscas-em-casa-de-homem-que-perseguia-fiel/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/homem-e-preso-por-estuprar-e-manter-a-propria-esposa-em-carcere-privado/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/homem-e-preso-por-violentar-sexualmente-crianca-de-7-anos/"
   },
   {
    "nivel": "info",
@@ -603,15 +699,7 @@
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-cumpre-preventiva-de-suspeito-por-importunacao-sexual-e-ameaca-contra-mulheres/"
-  },
-  {
-   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-cumpre-busca-e-apreensao-contra-suspeito-de-fazer-montagem-de-fotos-com-cunho-sexual-contra-adolescente/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-em-flagrante-autor-de-feminicidio-qualificado-praticado-na-presenca-da-filha-da-vitima/"
   },
   {
    "nivel": "info",
@@ -619,7 +707,35 @@
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-e-pcsp-identificam-e-prendem-suspeito-que-usava-perfil-falso-para-coagir-adolescentes-2/"
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-sequestra-patrimonio-de-lider-de-faccao-criminosa-ja-sao-20-imoveis-bloqueados-em-2025/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-fecha-casa-de-prostituicao-e-prende-duas-mulheres-por-maus-tratos-a-criancas/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-cumpre-mandado-relacionado-a-trafico-e-corrupcao-de-menores-contra-homem-preso-por-crime-sexual/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-identifica-mulher-que-gravou-videos-torturando-filha/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-cumpre-36-medidas-judiciais-no-rs-contra-grupo-criminoso-investigado-por-sextorsao/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-mulher-que-torturava-filha-de-1-ano-para-obrigar-ex-a-reatar-relacao/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-e-pmgo-prendem-em-flagrante-homem-por-assedio-sexual-e-perseguicao-contra-criancas/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/preso-em-alagoas-homem-suspeito-de-crime-de-tortura-mediante-sequestro/"
   },
   {
    "nivel": "info",
@@ -628,10 +744,6 @@
   {
    "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-homem-por-maus-tratos-carcere-privado-e-exploracao-financeira-contra-propria-mae/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-fecha-casa-de-prostituicao-e-prende-duas-mulheres-por-maus-tratos-a-criancas/"
   },
   {
    "nivel": "info",
@@ -648,10 +760,6 @@
   {
    "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pc-investiga-mulher-por-maus-tratos-ao-filho-de-5-meses-mandado-de-prisao-por-furto-em-aberto-foi-cumprido/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/policia-civil-prende-dois-homens-em-flagrante-por-violencia-sexual-contra-cadela/"
   },
   {
    "nivel": "info",
@@ -683,59 +791,35 @@
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-cumpre-mandado-de-busca-contra-motorista-de-aplicativo-investigado-por-possuir-material-de-pornografia-infantil/"
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/operacao-da-pcgo-prende-filho-por-maus-tratos-a-mae-de-87-anos/"
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-identifica-mulher-que-gravou-videos-torturando-filha/"
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/operacao-desamparo-prende-filha-por-explorar-mae-idosa-e-nao-lhe-prestar-socorro/"
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-mulher-que-torturava-filha-de-1-ano-para-obrigar-ex-a-reatar-relacao/"
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-autua-mae-e-padrasto-por-maus-tratos-a-adolescentes/"
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/caso-amelia-vitoria-pcgo-prende-autor-do-crime-em-menos-de-5-dias/"
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-sete-envolvidos-em-crimes-barbaros-que-somam-150-anos-de-condenacao/"
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/mae-e-padrasto-sao-presos-por-estupro-contra-crianca-de-12-anos/"
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-cumpre-preventiva-de-homem-que-mutilou-cachorro-apos-dona-do-animal-cobra-lo-divida/"
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/homem-e-preso-pela-pcgo-apos-estuprar-crianca-cuja-baba-e-sua-esposa/"
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/operacao-sleepers-conclui-investigacao-de-estupros-contra-criancas-por-pais-sociais/"
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/homem-e-preso-por-estupro-de-vulneravel-apos-relacao-com-namorada-de-13-anos/"
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/operacao-vetus-ii-preso-filho-por-deixar-idosa-passar-fome-e-usar-seu-beneficio-do-inss/"
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-apresenta-desfecho-de-investigacao-sobre-caso-thais-lara/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pc-investiga-baba-por-denunciar-falso-crime-de-estupro-a-crianca-de-7/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/policia-civil-prende-suspeito-de-estuprar-crianca-dos-3-aos-9-anos/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/menina-de-menos-de-2-anos-e-operada-apos-ser-estuprada-pelo-pai-preso-em-flagrante/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/idoso-de-72-anos-e-preso-por-abusar-da-neta-de-8-anos-de-idade/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/operacao-prende-grupo-que-se-passava-por-delegado-para-extorquir-vitimas/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/operacao-hooligans-dpca-indicia-16-envolvidos-com-torcidas-organizadas-suspeitos-de-tentativa-de-homicidio-e-outros-crimes/"
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/policia-civil-procura-por-mae-suspeita-de-queimar-filha-de-8-anos-com-colher-aquecida-no-fogo/"
   },
   {
    "nivel": "info",
@@ -743,7 +827,115 @@
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/dpca-prende-homem-suspeito-de-abusar-de-duas-irmas-de-15-e-3-anos-de-idade/"
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/dpca-prende-suspeito-de-estupro-e-tortura-a-sobrinha-com-microcefalia/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/caso-amelia-vitoria-pcgo-prende-autor-do-crime-em-menos-de-5-dias/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-homem-por-estupro-de-vulneravel-contra-duas-criancas/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/foragido-da-justica-goiana-e-preso-no-estado-de-minas-gerais/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-mae-e-madrasta-de-crianca-por-tentativa-de-homicidio-contra-a-menor/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-apresenta-desfecho-de-investigacao-sobre-caso-thais-lara/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/policia-civil-conclui-investigacao-sobre-morte-de-crianca-vitima-de-disparo-acidental/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/operacao-caronte-2a-fase-e-deflagrada-e-prende-entre-outros-guardas-investigados-por-morte-de-casal/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/policia-prende-suspeito-de-tentar-matar-desafeto-errar-tiro-e-acertar-crianca/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/dih-cumpre-mandado-de-prisao-de-suspeito-de-homicidio-crime-foi-motivado-por-ciumes/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/policia-civil-prende-dois-suspeitos-do-homicidio-do-menino-danilo-de-souza-7-anos/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/policia-civil-prende-foragido-suspeito-de-estupro-de-vulneravel-e-homicidio-qualificado/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-apoia-coirma-do-mato-grosso-na-elucidacao-de-serie-de-homicidios-nesse-estado/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pc-lavra-bocs-contra-menor-por-uso-de-documento-falso-e-falsidade-ideologica/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/policia-civil-prende-envolvido-em-morte-de-jovem-no-residencial-vale-dos-sonhos/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/operacao-visibilis-dpca-prende-investigado-por-tentativa-de-homicidio/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/especializadas-da-5a-drpc-realizam-prisoes-e-apreensoes-no-entorno-do-df/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pc-e-pm-apresentam-fatos-do-caso-ana-clara-em-coletiva/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/traficante-e-preso-ao-comercializar-drogas-na-presenca-de-crianca/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/prosseguem-investigacoes-sobre-mae-homicida/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/casal-suspeito-de-morte-de-crianca-e-preso-e-apresentado-pela-dih/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/delegacias-especializadas/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/dpca-pms-serao-indiciados-por-disparos-que-atingiram-crianca-no-setor-bueno/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/delegacia-de-policia-24hs/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-auxilia-filha-a-retirar-pertences-e-prende-mae-com-mandado-de-prisao-por-homicidio/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-cumpre-mandado-de-busca-contra-padrasto-por-importunacao-sexual-e-por-armazenar-imagens-intimas-de-enteada/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-homem-em-flagrante-apos-tentar-atropelar-ex-companheira-e-o-atual-parceiro/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/operacao-mulher-segura-apreensao-de-armas-de-fogo/"
   },
   {
    "nivel": "erro",
@@ -766,7 +958,19 @@
   {
    "nivel": "erro",
    "site": "SSP-GO",
-   "termo": "abuso sexual",
+   "termo": "estupro de vulnerável",
+   "msg": "HTTP 503"
+  },
+  {
+   "nivel": "erro",
+   "site": "SSP-GO",
+   "termo": "abuso sexual infantil",
+   "msg": "HTTP 503"
+  },
+  {
+   "nivel": "erro",
+   "site": "SSP-GO",
+   "termo": "pornografia infantil",
    "msg": "HTTP 503"
   },
   {
@@ -784,7 +988,13 @@
   {
    "nivel": "erro",
    "site": "SSP-GO",
-   "termo": "homicídio criança",
+   "termo": "criança",
+   "msg": "HTTP 503"
+  },
+  {
+   "nivel": "erro",
+   "site": "SSP-GO",
+   "termo": "adolescente",
    "msg": "HTTP 503"
   },
   {
@@ -795,43 +1005,11 @@
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/pmgo-deflagra-operacao-divisas-blindadas/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/revista-veja-destaca-goias-como-bom-exemplo-de-reducao-de-criminalidade/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/goias-continua-registrando-queda-em-crimes-violentos-em-2019/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/homem-preso-por-matar-esposa-e-enteada-e-indiciado-agora-por-importunacao-sexual/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/pcgo-e-policia-cientifica-elucidam-morte-de-mae-e-filho-em-incendio-criminoso/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/policia-cientifica-faz-operacao-em-presidios-de-goias-para-ampliar-banco-estadual-de-dna/"
-  },
-  {
-   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/policia-civil-de-goias-apresenta-resultados-recordes-em-2024/"
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/seguranca-publica-de-goias-divulga-balanco-das-acoes-de-2024/"
-  },
-  {
-   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/portaria-no-33-25-rop-rai-ead-ciclo-1-2025/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/pcgo-prende-suspeito-de-crime-sexual-apos-abordagem-a-mulher-em-via-publica/"
   },
   {
    "nivel": "info",
@@ -843,15 +1021,11 @@
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/dispensa-eletronica-88-2024-homologacao/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/goias-lidera-ranking-nacional-em-analise-de-dna-forense-e-fortalece-combate-a-criminalidade/"
-  },
-  {
-   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/operacao-arcanjo-gabriel-pcgo-prende-padrasto-investigado-por-estuprar-criancas-e-matar-companheira-ateando-fogo-nela/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/operacao-reforca-combate-a-violencia-contra-mulher/"
   },
   {
    "nivel": "info",
@@ -859,7 +1033,23 @@
   },
   {
    "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/pcgo-indicia-fisiculturista-por-feminicidio-contra-sua-companheira/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/pmgo-deflagra-operacao-divisas-blindadas/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/revista-veja-destaca-goias-como-bom-exemplo-de-reducao-de-criminalidade/"
+  },
+  {
+   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/integrantes-da-seguranca-de-goias-participam-de-encontro-no-mjsp-em-brasilia/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/ssp-faz-balanco-da-operacao-vanguarda/"
   },
   {
    "nivel": "info",
@@ -867,11 +1057,15 @@
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/caso-amelia-vitoria-pcgo-prende-autor-do-crime-em-menos-de-cinco-dias/"
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/secretaria-de-seguranca-publica-divulga-balanco-da-operacao-shamar/"
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/policia-civil-prende-investigado-por-armazenar-pornografia-infantil-e-filmar-crianca-enquanto-a-estuprava/"
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/acao-integrada-secretaria-de-seguranca-publica-lanca-operacao-shamar/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/secretaria-de-seguranca-publica-faz-balanco-de-acoes-das-forcas-de-seguranca-e-divulga-indicadores-criminais-do-primeiro-semestre-de-2023/"
   },
   {
    "nivel": "info",
@@ -879,15 +1073,27 @@
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/operacao-ametista-recolhe-material-genetico-de-condenados-para-elucidar-crimes/"
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/goias-alcanca-reducao-historica-em-indicadores-de-crimes-violento/"
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/forcas-de-seguranca-de-goias-elucidam-morte-de-adolescente-desaparecida-em-2019/"
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/homem-preso-por-matar-esposa-e-enteada-e-indiciado-agora-por-importunacao-sexual/"
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/policia-civil-de-goias-encontra-corpo-de-menina-desaparecida-e-prende-suspeito-de-matar-e-ocultar-cadaver/"
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/pcgo-e-policia-cientifica-elucidam-morte-de-mae-e-filho-em-incendio-criminoso/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/foram-800-vidas-poupadas-diz-caiado-ao-celebrar-indices-que-apontam-menor-numero-de-homicidios-em-goias-registrado-nos-ultimos-10-anos/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/em-live-com-municipios-policia-apresenta-balanco-da-maior-operacao-de-combate-a-violencia-contra-mulher/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/goias-continua-registrando-queda-em-crimes-violentos-em-2019/"
   },
   {
    "nivel": "info",
@@ -895,19 +1101,11 @@
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/tudo-isso-atrapalha-afirma-secretario-rodney-sobre-grande-numero-de-fake-news-que-circulam-sobre-buscas-por-lazaro-barbosa/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/dgap-realiza-reuniao-com-a-policia-cientifica-para-coletar-dna-de-condenados-por-crimes-hediondos/"
-  },
-  {
-   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/policia-civil-conclui-investigacao-e-indicia-homem-por-estupro-de-vulneravel/"
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/em-live-com-municipios-policia-apresenta-balanco-da-maior-operacao-de-combate-a-violencia-contra-mulher/"
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/estuprador-em-serie-investigacao-feita-em-goias-e-reconhecida-internacionalmente/"
   },
   {
    "nivel": "info",
@@ -919,11 +1117,23 @@
   },
   {
    "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/policia-civil-prende-investigado-por-armazenar-pornografia-infantil-e-filmar-crianca-enquanto-a-estuprava/"
+  },
+  {
+   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/pcgo-e-pmgo-prendem-em-flagrante-homem-por-assedio-sexual-e-perseguicao-contra-criancas/"
   },
   {
    "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/caso-amelia-vitoria-pcgo-prende-autor-do-crime-em-menos-de-cinco-dias/"
+  },
+  {
+   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/lei-veda-visitas-intimas-no-sistema-penitenciario-goiano/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/policia-civil-de-goias-encontra-corpo-de-menina-desaparecida-e-prende-suspeito-de-matar-e-ocultar-cadaver/"
   },
   {
    "nivel": "info",
@@ -959,19 +1169,23 @@
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/pcgo-indicia-fisiculturista-por-feminicidio-contra-sua-companheira/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/acao-integrada-secretaria-de-seguranca-publica-lanca-operacao-shamar/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/estuprador-em-serie-investigacao-feita-em-goias-e-reconhecida-internacionalmente/"
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/pcgo-prende-suspeito-de-crime-sexual-apos-abordagem-a-mulher-em-via-publica/"
   },
   {
    "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/seguranca/operacao-da-policia-civil-prende-80-acusados-de-violencia-contra-mulheres/"
+  },
+  {
+   "nivel": "erro",
+   "site": "PMGO",
+   "termo": "feminicídio",
+   "msg": "HTTP 503"
+  },
+  {
+   "nivel": "erro",
+   "site": "PMGO",
+   "termo": "tentativa de feminicídio",
+   "msg": "HTTP 503"
   },
   {
    "nivel": "erro",
@@ -982,7 +1196,19 @@
   {
    "nivel": "erro",
    "site": "PMGO",
-   "termo": "violência sexual",
+   "termo": "estupro de vulnerável",
+   "msg": "HTTP 503"
+  },
+  {
+   "nivel": "erro",
+   "site": "PMGO",
+   "termo": "abuso sexual infantil",
+   "msg": "HTTP 503"
+  },
+  {
+   "nivel": "erro",
+   "site": "PMGO",
+   "termo": "exploração sexual",
    "msg": "HTTP 503"
   },
   {
@@ -994,96 +1220,14 @@
   {
    "nivel": "erro",
    "site": "PMGO",
-   "termo": "homicídio criança",
+   "termo": "maus-tratos",
    "msg": "HTTP 503"
   },
   {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/operacao-shamar-combate-a-violencia-domestica-e-familiar-contra-a-mulher-e-ao-feminicidio/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/rotam-prende-autor-de-feminicidio-e-tentativa-de-homicidio/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/27o-bpm-prende-autor-de-tentativa-de-feminicidio/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/operacao-mancha-criminal-2-bpmchoque-desmantela-caso-de-feminicidio-e-efetua-prisao-em-flagrante/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/revista-veja-destaca-goias-como-bom-exemplo-de-reducao-de-criminalidade/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/reducao-dos-indices-de-criminalidade-de-goias/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/19-bpm-prende-autor-de-tentativa-de-feminicidio-com-arma-de-fogo/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/pmgo-2o-crpm-deflagra-a-operacao-parabellum-i/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/apos-tentar-matar-companheira-a-facadas-foragido-da-justica-e-preso-por-equipes-do-27o-bpm-2o-crpm/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/operacao-noctua-oculos-16-coipm-da-pmgo/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/goias-alcanca-reducao-historica-em-indicadores-de-crimes-violentos/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/bpmrural-prende-homem-por-tentativa-de-homicidio/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/8o-bpm-prende-suspeito-de-dupla-tentativa-de-feminicidio/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/cpe-41-bpm-no-combate-ao-crime-de-feminicidio/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/batalhao-rural-no-combate-ao-sequestro-e-tentativa-de-feminicidio/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/batalhao-maria-da-penha-localiza-e-prende-autor-de-tentativa-de-feminicidio/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/rotam-prende-suspeito-de-matar-mulher-a-facadas-por-ciumes/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/batalhao-maria-da-penha-no-combate-ao-crime-de-feminicidio/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/bpmchoque-prende-autor-de-feminicidio-e-de-tentativa-de-latrocinio/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/rotam-prende-autor-de-feminicidio/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/pmgo-prende-em-flagrante-autor-de-feminicidio-no-jardim-inga/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/18o-bpm-no-combate-ao-feminicidio/"
+   "nivel": "erro",
+   "site": "PMGO",
+   "termo": "DPCA",
+   "msg": "HTTP 503"
   },
   {
    "nivel": "info",
@@ -1099,127 +1243,11 @@
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/2o-bpmchoque-apreende-armas-de-fogo/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/41obpm-02ocrpm-recaptura-05-foragidos-da-justica-em-menos-de-12-horas/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/batalhao-rural-recaptura-foragido-da-justica-pelo-crime-de-estupro-de-vulneravel/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/bpmrural-no-combate-aos-crimes-contra-a-dignidade-sexual/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/pm-age-rapido-e-impede-estupro-de-crianca-de-8-anos/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/71339-2/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/6o-bpm-prende-homem-por-estupro-de-vulneravel/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/41o-bpm-prende-foragido-da-justica-pelo-crime-de-estupro/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/46-bpm-e-bpmrural-prendem-autor-de-estupro-de-vulneravel/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/batalhao-rural-captura-sete-foragidos-da-justica-na-zona-rural-de-goias/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/bpmfaz-recaptura-foragida-da-justica-do-estado-do-para/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/41obpm-prende-em-flagrante-suspeito-de-estupro-de-vulneravel/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/38o-bpm-no-combate-ao-estupro-de-vulneravel/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/batalhao-rural-e-44-batalhao-prendem-autores-de-violencia-domestica-e-estupro/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/bpmrural-recaptura-dois-foragidos-da-justica-na-zona-rural/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/cpe-aparecida-no-combate-aos-crimes-de-estupro-e-roubo/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/rotam-no-combate-a-evasao-carceraria/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/8o-bpm-prende-individuo-por-tentativa-de-estupro/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/46o-bpm-prende-suspeito-de-estupro-com-mandado-de-prisao-em-aberto/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/__trashed-5/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/ex-companheiro-acusado-de-estupro-e-preso-por-descumprir-medida-protetiva/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/policiais-militares-do-30-bpm-apreende-arma-de-fogo-durante-abordagem/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/pm-prende-autor-de-estupro-de-vulneravel/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/2a-cipm-resgata-vitima-de-roubo-estupro-e-prende-autor-no-jardim-inga/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/pmgo-deflagra-operacao-seguranca-em-acao-xviii-1o-crpm/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/18o-batalhao-prende-suspeito-de-estupro/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/policia-militar-realiza-operacao-18o-crpm-mais-seguro/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/13o-bpm-apresenta-reducao-significativa-dos-indices-de-criminalidade-na-regiao-noroeste-da-capital/"
-  },
-  {
-   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/estagio-de-prevencao-de-exploracao-abuso-e-assedio-sexual-pseah-pm-igpm-ch-mis-paz-av-igpm-coter/"
   },
   {
    "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/dia-nacional-de-combate-ao-abuso-e-exploracao-sexual-de-criancas-e-adolescentes/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/operacao-integrada-parador-27/"
   },
   {
    "nivel": "info",
@@ -1251,11 +1279,23 @@
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/pmgo-prende-autor-de-tentativa-de-homicidio-ocorrido-no-residencial-elza-fronza/"
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/bpmrural-no-combate-aos-crimes-contra-a-dignidade-sexual/"
   },
   {
    "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/8o-crpm-e-19a-cipm-cpe-e-pcgo-prendem-padastro-por-homicidio-de-crianca-de-02-anos/"
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/ex-companheiro-acusado-de-estupro-e-preso-por-descumprir-medida-protetiva/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/pm-prende-autor-de-estupro-de-vulneravel/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/41obpm-prende-em-flagrante-suspeito-de-estupro-de-vulneravel/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/operacao-integrada-parador-27/"
   },
   {
    "nivel": "info",
@@ -1268,6 +1308,22 @@
   {
    "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/policia-militar-no-combate-a-violencia-infantil/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/pmgo-prende-autor-de-tentativa-de-homicidio-ocorrido-no-residencial-elza-fronza/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/8o-crpm-e-19a-cipm-cpe-e-pcgo-prendem-padastro-por-homicidio-de-crianca-de-02-anos/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/12a-cipm-preso-autor-de-triplo-homicidio-praticado-em-gurinhata-mg/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiamilitar/batalhao-maria-da-penha-localiza-e-prende-autor-de-tentativa-de-feminicidio/"
   }
  ]
 }
