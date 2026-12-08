@@ -1,6 +1,6 @@
 {
  "_comentario": "Gerado por scripts/coletar_ocorrencias.py a partir de notas oficiais. Nenhum texto, nome ou endereço é armazenado.",
- "gerado_em": "2026-12-07T23:04:28+00:00",
+ "gerado_em": "2026-12-08T21:34:30+00:00",
  "desde": "2015-01-01",
  "fontes_consultadas": [
   {
@@ -19,8 +19,47 @@
    "api": "https://goias.gov.br/policiamilitar/wp-json/wp/v2/posts"
   }
  ],
- "total": 2680,
+ "total": 2681,
  "ocorrencias": [
+  {
+   "id": "sspgo-383140",
+   "categoria": "violencia_sexual_crianca",
+   "categorias_secundarias": [
+    "violencia_sexual"
+   ],
+   "publico": "criancas_adolescentes",
+   "municipio": "Caldas Novas",
+   "codigo_ibge": "5204508",
+   "bairro": null,
+   "precisao_local": "municipio",
+   "lat": -17.7441,
+   "lon": -48.6246,
+   "data_publicacao": "2026-12-08",
+   "data_fato": null,
+   "status_juridico": "investigacao",
+   "medidas": [
+    "prisão em flagrante",
+    "prisão preventiva",
+    "busca e apreensão"
+   ],
+   "fonte_status": "oficial_confirmada",
+   "fontes": [
+    {
+     "orgao": "Secretaria de Estado da Segurança Pública de Goiás",
+     "sigla": "SSP-GO",
+     "url": "https://goias.gov.br/seguranca/pcgo-deflagra-operacao-falso-avatar-em-sp-e-prende-investigado-por-exploracao-sexual-infantil-digital/",
+     "data_publicacao": "2026-12-08",
+     "tipo": "nota_oficial"
+    }
+   ],
+   "classificador": 6,
+   "extracao": "conteudo",
+   "coletado_em": "2026-12-08",
+   "modificado_fonte": "2026-12-08T11:22:49",
+   "possivel_duplicidade": [],
+   "reportagens": [],
+   "destaque": false
+  },
   {
    "id": "pcgo-264339",
    "categoria": "violencia_sexual",
