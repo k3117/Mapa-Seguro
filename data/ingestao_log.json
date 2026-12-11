@@ -1,5 +1,5 @@
 {
- "executado_em": "2026-12-10T00:14:45.817687+00:00",
+ "executado_em": "2026-12-11T02:46:27.114812+00:00",
  "eventos": [
   {
    "nivel": "info",
@@ -74,8 +74,8 @@
    }
   },
   {
-   "nivel": "info",
-   "msg": "malha IBGE de Goiás atualizada"
+   "nivel": "aviso",
+   "msg": "malha IBGE não atualizada: 520 Server Error: <none> for url: https://servicodados.ibge.gov.br/api/v3/malhas/estados/52?formato=application/vnd.geo+json&qualidade=minima"
   }
  ]
 }
