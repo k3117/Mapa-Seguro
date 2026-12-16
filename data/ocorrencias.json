@@ -1,6 +1,6 @@
 {
  "_comentario": "Gerado por scripts/coletar_ocorrencias.py a partir de notas oficiais. Nenhum texto, nome ou endereço é armazenado.",
- "gerado_em": "2026-12-16T04:31:36+00:00",
+ "gerado_em": "2026-12-16T19:37:31+00:00",
  "desde": "2015-01-01",
  "fontes_consultadas": [
   {
@@ -19,8 +19,83 @@
    "api": "https://goias.gov.br/policiamilitar/wp-json/wp/v2/posts"
   }
  ],
- "total": 2681,
+ "total": 2683,
  "ocorrencias": [
+  {
+   "id": "pcgo-264513",
+   "categoria": "violencia_sexual_crianca",
+   "categorias_secundarias": [],
+   "publico": "criancas_adolescentes",
+   "municipio": "Inhumas",
+   "codigo_ibge": "5210000",
+   "bairro": null,
+   "precisao_local": "municipio",
+   "lat": -16.3611,
+   "lon": -49.5001,
+   "data_publicacao": "2026-12-16",
+   "data_fato": null,
+   "status_juridico": "investigacao",
+   "medidas": [
+    "prisão em flagrante",
+    "busca e apreensão"
+   ],
+   "fonte_status": "oficial_confirmada",
+   "fontes": [
+    {
+     "orgao": "Polícia Civil do Estado de Goiás",
+     "sigla": "PCGO",
+     "url": "https://goias.gov.br/policiacivil/policia-civil-e-ministerio-publico-prendem-investigado-em-operacao-contra-a-exploracao-sexual-de-menores-na-internet/",
+     "data_publicacao": "2026-12-16",
+     "tipo": "nota_oficial"
+    }
+   ],
+   "classificador": 6,
+   "extracao": "conteudo",
+   "coletado_em": "2026-12-16",
+   "modificado_fonte": "2026-12-16T14:36:01",
+   "possivel_duplicidade": [],
+   "reportagens": [],
+   "destaque": false
+  },
+  {
+   "id": "pcgo-264527",
+   "categoria": "violencia_sexual_crianca",
+   "categorias_secundarias": [
+    "violencia_sexual"
+   ],
+   "publico": "criancas_adolescentes",
+   "municipio": "São Miguel do Passa Quatro",
+   "codigo_ibge": "5220264",
+   "bairro": null,
+   "precisao_local": "municipio",
+   "lat": -17.0582,
+   "lon": -48.662,
+   "data_publicacao": "2026-12-16",
+   "data_fato": null,
+   "status_juridico": "inquerito",
+   "medidas": [
+    "prisão em flagrante",
+    "prisão preventiva",
+    "busca e apreensão"
+   ],
+   "fonte_status": "oficial_confirmada",
+   "fontes": [
+    {
+     "orgao": "Polícia Civil do Estado de Goiás",
+     "sigla": "PCGO",
+     "url": "https://goias.gov.br/policiacivil/operacao-falso-afeto-pcgo-prende-investigado-por-extorquir-adolescente-para-nao-divulgar-fotos-intimas/",
+     "data_publicacao": "2026-12-16",
+     "tipo": "nota_oficial"
+    }
+   ],
+   "classificador": 6,
+   "extracao": "conteudo",
+   "coletado_em": "2026-12-16",
+   "modificado_fonte": "2026-12-16T15:02:23",
+   "possivel_duplicidade": [],
+   "reportagens": [],
+   "destaque": false
+  },
   {
    "id": "sspgo-383140",
    "categoria": "violencia_sexual_crianca",
