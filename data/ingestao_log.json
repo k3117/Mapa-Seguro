@@ -1,81 +1,53 @@
 {
- "executado_em": "2026-12-25T16:45:08.081546+00:00",
+ "executado_em": "2026-12-26T17:58:03.418035+00:00",
  "eventos": [
   {
-   "nivel": "info",
+   "nivel": "aviso",
+   "msg": "descoberta falhou: HTTPSConnectionPool(host='goias.gov.br', port=443): Max retries exceeded with url: /seguranca/estatisticas/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='goias.gov.br', port=443) at 0x7f2e317f7290>, 'Connection to goias.gov.br timed out. (connect timeout=60)'))"
+  },
+  {
+   "nivel": "erro",
    "ano": 2025,
-   "msg": "conferido e atualizado",
-   "via": {
-    "feminicidio": "tabela",
-    "estupro": "tabela"
-   }
+   "msg": "download falhou: HTTPSConnectionPool(host='goias.gov.br', port=443): Max retries exceeded with url: /seguranca/wp-content/uploads/sites/56/2026/04/Estatisticas-de-2025.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='goias.gov.br', port=443) at 0x7f2e3083b860>, 'Connection to goias.gov.br timed out. (connect timeout=60)'))"
   },
   {
-   "nivel": "info",
+   "nivel": "erro",
    "ano": 2024,
-   "msg": "conferido e atualizado",
-   "via": {
-    "feminicidio": "tabela",
-    "estupro": "tabela"
-   }
+   "msg": "download falhou: HTTPSConnectionPool(host='goias.gov.br', port=443): Max retries exceeded with url: /seguranca/wp-content/uploads/sites/56/2026/02/estatisticas_2024.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='goias.gov.br', port=443) at 0x7f2e2fe306e0>, 'Connection to goias.gov.br timed out. (connect timeout=60)'))"
   },
   {
-   "nivel": "info",
+   "nivel": "erro",
    "ano": 2023,
-   "msg": "conferido e atualizado",
-   "via": {
-    "feminicidio": "tabela",
-    "estupro": "tabela"
-   }
+   "msg": "download falhou: HTTPSConnectionPool(host='goias.gov.br', port=443): Max retries exceeded with url: /seguranca/wp-content/uploads/sites/56/2026/02/estatisticas_2023.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='goias.gov.br', port=443) at 0x7f2e2ffdbbf0>, 'Connection to goias.gov.br timed out. (connect timeout=60)'))"
   },
   {
-   "nivel": "info",
+   "nivel": "erro",
    "ano": 2022,
-   "msg": "conferido e atualizado",
-   "via": {
-    "feminicidio": "tabela",
-    "estupro": "tabela"
-   }
+   "msg": "download falhou: HTTPSConnectionPool(host='goias.gov.br', port=443): Max retries exceeded with url: /seguranca/wp-content/uploads/sites/56/2026/02/estatisticas_2022.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='goias.gov.br', port=443) at 0x7f2e2fe30770>, 'Connection to goias.gov.br timed out. (connect timeout=60)'))"
   },
   {
-   "nivel": "info",
+   "nivel": "erro",
    "ano": 2021,
-   "msg": "conferido e atualizado",
-   "via": {
-    "feminicidio": "tabela",
-    "estupro": "tabela"
-   }
+   "msg": "download falhou: HTTPSConnectionPool(host='goias.gov.br', port=443): Max retries exceeded with url: /seguranca/wp-content/uploads/sites/56/2026/02/estatisticas_2021.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='goias.gov.br', port=443) at 0x7f2e2fe30e00>, 'Connection to goias.gov.br timed out. (connect timeout=60)'))"
   },
   {
-   "nivel": "info",
+   "nivel": "erro",
    "ano": 2020,
-   "msg": "conferido e atualizado",
-   "via": {
-    "feminicidio": "tabela",
-    "estupro": "tabela"
-   }
+   "msg": "download falhou: HTTPSConnectionPool(host='goias.gov.br', port=443): Max retries exceeded with url: /seguranca/wp-content/uploads/sites/56/2026/02/estatisticas_2020.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='goias.gov.br', port=443) at 0x7f2e2fe31490>, 'Connection to goias.gov.br timed out. (connect timeout=60)'))"
   },
   {
-   "nivel": "info",
+   "nivel": "erro",
    "ano": 2019,
-   "msg": "conferido e atualizado",
-   "via": {
-    "feminicidio": "tabela",
-    "estupro": "tabela"
-   }
+   "msg": "download falhou: HTTPSConnectionPool(host='goias.gov.br', port=443): Max retries exceeded with url: /seguranca/wp-content/uploads/sites/56/2026/02/estatisticas_2019.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='goias.gov.br', port=443) at 0x7f2e2fe31c40>, 'Connection to goias.gov.br timed out. (connect timeout=60)'))"
   },
   {
-   "nivel": "info",
+   "nivel": "erro",
    "ano": 2018,
-   "msg": "conferido e atualizado",
-   "via": {
-    "feminicidio": "tabela",
-    "estupro": "tabela"
-   }
+   "msg": "download falhou: HTTPSConnectionPool(host='goias.gov.br', port=443): Max retries exceeded with url: /seguranca/wp-content/uploads/sites/56/2026/02/estatisticas_2018.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='goias.gov.br', port=443) at 0x7f2e2fe32450>, 'Connection to goias.gov.br timed out. (connect timeout=60)'))"
   },
   {
-   "nivel": "info",
-   "msg": "malha IBGE de Goiás atualizada"
+   "nivel": "aviso",
+   "msg": "malha IBGE não atualizada: 403 Client Error: Forbidden for url: https://servicodados.ibge.gov.br/api/v3/malhas/estados/52?formato=application/vnd.geo+json&qualidade=minima"
   }
  ]
 }
