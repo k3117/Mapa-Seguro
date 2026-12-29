@@ -1,6 +1,10 @@
 {
- "executado_em": "2026-12-28T20:12:32.952331+00:00",
+ "executado_em": "2026-12-29T17:25:38.288709+00:00",
  "eventos": [
+  {
+   "nivel": "aviso",
+   "msg": "descoberta falhou: 503 Server Error: Service Unavailable for url: https://goias.gov.br/seguranca/estatisticas/"
+  },
   {
    "nivel": "info",
    "ano": 2025,
