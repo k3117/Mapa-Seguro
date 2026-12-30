@@ -1,44 +1,8 @@
 {
- "executado_em": "2026-12-29T17:24:49+00:00",
- "posts_analisados": 6774,
+ "executado_em": "2026-12-30T19:11:23+00:00",
+ "posts_analisados": 6663,
  "registros": 2683,
  "eventos": [
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/preso-suspeito-de-tentativa-de-feminicidio/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/preso-suspeito-de-feminicidio-e-maus-tratos-a-companheira-idosa/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/sogro-envolvido-em-morte-de-genro-e-preso/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/dih-prende-envolvido-em-homicidio/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-apoia-pcsp-em-prisao-de-autor-de-homicidio-que-chocou-itu/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/crimes-passionais/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/dih-prende-condenado-que-matou-a-ex-mulher-e-deixou-a-amiga-dela-paraplegica/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/dih-apreende-adolescente-que-matou-homem-apos-caca/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/gih-prende-filho-que-matou-o-proprio-pai/"
-  },
   {
    "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/homem-que-matou-idosa-para-roubar-bolsa-e-preso-pela-policia-civil/"
@@ -205,6 +169,10 @@
   },
   {
    "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/operacao-arcanjo-gabriel-pcgo-prende-padrasto-investigado-por-estuprar-criancas-e-matar-companheira-ateando-fogo-nela/"
+  },
+  {
+   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-cumpre-mandado-de-prisao-do-rj-contra-cirurgiao-plastico-por-crimes-contra-ex-companheira/"
   },
   {
@@ -277,7 +245,15 @@
   },
   {
    "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/xadrez-121-dupla-e-presa-em-flagrante-por-subtrair-semijoias-de-comercio/"
+  },
+  {
+   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-padrasto-por-estupro-contra-enteada-de-10-anos/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/xadrez-121-pcgo-deflagra-operacao-para-cumprimento-de-mandados-de-prisoes-e-flagrantes/"
   },
   {
    "nivel": "info",
@@ -413,6 +389,10 @@
   },
   {
    "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/balanco-pcgo-instaura-quase-2-mil-inqueritos-durante-operacao-atria/"
+  },
+  {
+   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/operacao-atria-localiza-adolescente-e-prende-autor-de-estupro-de-vulneravel/"
   },
   {
@@ -542,6 +522,10 @@
   {
    "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/grupo-especializado-no-atendimento-a-vitima-de-crimes-raciais-e-delitos-de-intolerancia-geacri/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/gih-aparecida-prende-terceiro-envolvido-em-homicidio-contra-adolescente-de-16-anos-corpo-foi-carbonizado/"
   },
   {
    "nivel": "info",
@@ -1037,6 +1021,10 @@
   },
   {
    "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-em-flagrante-autor-de-feminicidio-qualificado-praticado-na-presenca-da-filha-da-vitima/"
+  },
+  {
+   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-e-pces-prendem-investigado-por-crimes-sexuais-envolvendo-criancas-e-adolescentes/"
   },
   {
@@ -1433,6 +1421,10 @@
   },
   {
    "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/preso-suspeito-de-feminicidio-e-maus-tratos-a-companheira-idosa/"
+  },
+  {
+   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/filho-que-agredia-pai-idoso-e-o-obrigava-a-tomar-calmantes-e-preso-pela-deai/"
   },
   {
@@ -1445,11 +1437,19 @@
   },
   {
    "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-homem-que-tentou-matar-ex-companheira-a-facadas-por-nao-aceitar-fim-do-relacionamento/"
+  },
+  {
+   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-homem-em-flagrante-apos-tentar-atropelar-ex-companheira-e-o-atual-parceiro/"
   },
   {
    "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/operacao-mulher-segura-apreensao-de-armas-de-fogo/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/policia-civil-delimita-autoria-e-conduta-de-fisiculturista-por-feminicidio-contra-sua-companheira/"
   },
   {
    "nivel": "info",
