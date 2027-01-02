@@ -1,28 +1,8 @@
 {
- "executado_em": "2027-01-01T17:32:32+00:00",
- "posts_analisados": 6774,
+ "executado_em": "2027-01-02T16:24:39+00:00",
+ "posts_analisados": 6689,
  "registros": 2683,
  "eventos": [
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/preso-suspeito-de-tentativa-de-feminicidio/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/preso-suspeito-de-feminicidio-e-maus-tratos-a-companheira-idosa/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/sogro-envolvido-em-morte-de-genro-e-preso/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/dih-prende-envolvido-em-homicidio/"
-  },
-  {
-   "nivel": "info",
-   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-apoia-pcsp-em-prisao-de-autor-de-homicidio-que-chocou-itu/"
-  },
   {
    "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/crimes-passionais/"
@@ -277,7 +257,15 @@
   },
   {
    "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/xadrez-121-dupla-e-presa-em-flagrante-por-subtrair-semijoias-de-comercio/"
+  },
+  {
+   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/pcgo-prende-padrasto-por-estupro-contra-enteada-de-10-anos/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/xadrez-121-pcgo-deflagra-operacao-para-cumprimento-de-mandados-de-prisoes-e-flagrantes/"
   },
   {
    "nivel": "info",
@@ -413,6 +401,10 @@
   },
   {
    "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/balanco-pcgo-instaura-quase-2-mil-inqueritos-durante-operacao-atria/"
+  },
+  {
+   "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/operacao-atria-localiza-adolescente-e-prende-autor-de-estupro-de-vulneravel/"
   },
   {
@@ -542,6 +534,10 @@
   {
    "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/grupo-especializado-no-atendimento-a-vitima-de-crimes-raciais-e-delitos-de-intolerancia-geacri/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/gih-aparecida-prende-terceiro-envolvido-em-homicidio-contra-adolescente-de-16-anos-corpo-foi-carbonizado/"
   },
   {
    "nivel": "info",
@@ -1430,6 +1426,10 @@
   {
    "nivel": "info",
    "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/operacao-vetus-ii-preso-filho-por-deixar-idosa-passar-fome-e-usar-seu-beneficio-do-inss/"
+  },
+  {
+   "nivel": "info",
+   "msg": "sem município de Goiás identificado: https://goias.gov.br/policiacivil/preso-suspeito-de-feminicidio-e-maus-tratos-a-companheira-idosa/"
   },
   {
    "nivel": "info",
